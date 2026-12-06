@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2078-two-furthest-houses-with-different-colors](https://github.com/arshuroshan/Top-Interview-150/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/arshuroshan/Programming-Workouts/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/arshuroshan/Programming-Workouts/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/arshuroshan/Programming-Workouts/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/arshuroshan/Top-Interview-150/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2126-destroying-asteroids](https://github.com/arshuroshan/Top-Interview-150/tree/master/2126-destroying-asteroids) |
 | [2144-maximum-difference-between-increasing-elements](https://github.com/arshuroshan/Top-Interview-150/tree/master/2144-maximum-difference-between-increasing-elements) |
@@ -2023,6 +2024,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1558-course-schedule-iv](https://github.com/arshuroshan/Top-Interview-150/tree/master/1558-course-schedule-iv) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/arshuroshan/Top-Interview-150/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/arshuroshan/Top-Interview-150/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
+| [2097-valid-arrangement-of-pairs](https://github.com/arshuroshan/Programming-Workouts/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2201-valid-arrangement-of-pairs](https://github.com/arshuroshan/Top-Interview-150/tree/master/2201-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/arshuroshan/Programming-Workouts/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/arshuroshan/Programming-Workouts/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -2238,6 +2240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/arshuroshan/Programming-Workouts/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2201-valid-arrangement-of-pairs](https://github.com/arshuroshan/Top-Interview-150/tree/master/2201-valid-arrangement-of-pairs) |
 ## Geometry
 | Problem Name | Difficulty |
@@ -2376,6 +2379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/arshuroshan/Programming-Workouts/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/arshuroshan/Programming-Workouts/tree/main/2076-process-restricted-friend-requests/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/arshuroshan/Programming-Workouts/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/arshuroshan/Programming-Workouts/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2577-minimum-time-to-visit-a-cell-in-a-grid](https://github.com/arshuroshan/Top-Interview-150/tree/master/2577-minimum-time-to-visit-a-cell-in-a-grid) |
 | [2685-count-the-number-of-complete-components](https://github.com/arshuroshan/Programming-Workouts/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -2451,4 +2455,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/arshuroshan/Programming-Workouts/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/arshuroshan/Programming-Workouts/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/arshuroshan/Programming-Workouts/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
