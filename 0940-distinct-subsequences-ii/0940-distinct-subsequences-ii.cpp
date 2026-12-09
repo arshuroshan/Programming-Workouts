@@ -1,18 +1,19 @@
+
 class Solution {
 public:
     int distinctSubseqII(string s) {
-        const long long MOD = 1000000007;
-        vector<long long> dp(26);
+        const int MOD = 1e9 + 7;
+        vector<long long> ending(26, 0);
         long long total = 0;
 
-        for (char c : s) {
-            int idx = c - 'a';
-            long long next = (total + 1) % MOD;
+        for (char ch : s) {
+            int idx = ch - 'a';
+            long long current = (total + 1) % MOD;
 
-            total = (total - dp[idx] + next + MOD) % MOD;
-            dp[idx] = next;
+            total = (total - ending[idx] + current + MOD) % MOD;
+            ending[idx] = current;
         }
 
-        return (int)total;
+        return static_cast<int>(total);
     }
 };
