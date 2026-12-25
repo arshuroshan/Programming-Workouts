@@ -755,6 +755,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/arshuroshan/Top-Interview-150/tree/master/0539-minimum-time-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/arshuroshan/Programming-Workouts/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0670-maximum-swap](https://github.com/arshuroshan/Top-Interview-150/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/arshuroshan/Programming-Workouts/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0679-24-game](https://github.com/arshuroshan/Top-Interview-150/tree/master/0679-24-game) |
 | [0788-rotated-digits](https://github.com/arshuroshan/Top-Interview-150/tree/master/0788-rotated-digits) |
 | [0797-rabbits-in-forest](https://github.com/arshuroshan/Top-Interview-150/tree/master/0797-rabbits-in-forest) |
@@ -1108,6 +1109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0201-bitwise-and-of-numbers-range](https://github.com/arshuroshan/Top-Interview-150/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0222-count-complete-tree-nodes](https://github.com/arshuroshan/Top-Interview-150/tree/master/0222-count-complete-tree-nodes) |
 | [0401-binary-watch](https://github.com/arshuroshan/Top-Interview-150/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/arshuroshan/Programming-Workouts/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0756-pyramid-transition-matrix](https://github.com/arshuroshan/Top-Interview-150/tree/master/0756-pyramid-transition-matrix) |
 | [1386-cinema-seat-allocation](https://github.com/arshuroshan/Programming-Workouts/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1435-xor-queries-of-a-subarray](https://github.com/arshuroshan/Top-Interview-150/tree/master/1435-xor-queries-of-a-subarray) |
@@ -2058,6 +2060,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/arshuroshan/Top-Interview-150/tree/master/0399-evaluate-division) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/arshuroshan/Top-Interview-150/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/arshuroshan/Top-Interview-150/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/arshuroshan/Programming-Workouts/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0676-implement-magic-dictionary](https://github.com/arshuroshan/Programming-Workouts/tree/main/0676-implement-magic-dictionary/) | Medium |
 | [0684-redundant-connection](https://github.com/arshuroshan/Top-Interview-150/tree/master/0684-redundant-connection) |
 | [0820-find-eventual-safe-states](https://github.com/arshuroshan/Top-Interview-150/tree/master/0820-find-eventual-safe-states) |
@@ -2118,6 +2121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0433-minimum-genetic-mutation](https://github.com/arshuroshan/Top-Interview-150/tree/master/0433-minimum-genetic-mutation) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/arshuroshan/Top-Interview-150/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/arshuroshan/Top-Interview-150/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/arshuroshan/Programming-Workouts/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/arshuroshan/Top-Interview-150/tree/master/0684-redundant-connection) |
 | [0820-find-eventual-safe-states](https://github.com/arshuroshan/Top-Interview-150/tree/master/0820-find-eventual-safe-states) |
 | [0854-making-a-large-island](https://github.com/arshuroshan/Top-Interview-150/tree/master/0854-making-a-large-island) |
